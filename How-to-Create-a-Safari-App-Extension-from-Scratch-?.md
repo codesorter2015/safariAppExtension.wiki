@@ -1,0 +1,16 @@
+This information walks you through the following steps to build your own Safari App Extension:
+
+* Debug your Safari App Extension with these techniques.
+https://developer.apple.com/documentation/safariservices/safari_app_extensions/troubleshooting_your_safari_app_extension
+
+* Adjusting Website Access Permissions
+https://developer.apple.com/documentation/safariservices/safari_app_extensions/safari_app_extension_info_property_list_keys/adjusting_website_access_permissions
+
+* Permissions for Scripts and Style Sheets
+https://developer.apple.com/documentation/safariservices/safari_app_extensions/safari_app_extension_info_property_list_keys/about_permissions_for_scripts_and_style_sheets
+
+* Setting Safari App Extension Feature Keys
+https://developer.apple.com/documentation/safariservices/safari_app_extensions/safari_app_extension_info_property_list_keys/setting_safari_app_extension_feature_keys
+
+* SFSafariContentScript - Info.plist
+* SFSafariStyleSheet    - Info.plist 
