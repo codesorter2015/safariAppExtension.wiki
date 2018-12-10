@@ -12,5 +12,9 @@ https://developer.apple.com/documentation/safariservices/safari_app_extensions/s
 * Setting Safari App Extension Feature Keys
 https://developer.apple.com/documentation/safariservices/safari_app_extensions/safari_app_extension_info_property_list_keys/setting_safari_app_extension_feature_keys
 
-* SFSafariContentScript - Info.plist
-* SFSafariStyleSheet    - Info.plist 
+* SFSafariContentScript - Info.plist (Key)
+* SFSafariStyleSheet    - Info.plist (Key)
+* SFSafariContextMenu   - Info.plist (Key)
+
+Reference Link:
+[link1](https://devstreaming-cdn.apple.com/videos/wwdc/2016/214b51jlndqja1bpptt/214/214_extending_your_app_with_safari_app_extensions.pdf?dl=1)
