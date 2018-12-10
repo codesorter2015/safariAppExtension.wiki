@@ -12,10 +12,20 @@ https://developer.apple.com/documentation/safariservices/safari_app_extensions/s
 * Setting Safari App Extension Feature Keys
 https://developer.apple.com/documentation/safariservices/safari_app_extensions/safari_app_extension_info_property_list_keys/setting_safari_app_extension_feature_keys
 
+Build Process:
+
+When you build an extension based on an Xcode template, you get an extension bundle that ends in .appex. 
+
+
+
 * SFSafariContentScript - Info.plist (Key)
 * SFSafariStyleSheet    - Info.plist (Key)
 * SFSafariContextMenu   - Info.plist (Key)
 * SFSafariToolbarItem   - Info.plist (Key)
+
+
+
+
 
 All methods should be defined on **SFSafariExtensionHandler**
 
