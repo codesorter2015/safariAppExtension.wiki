@@ -20,7 +20,9 @@ https://developer.apple.com/documentation/safariservices/safari_app_extensions/s
 All methods should be defined on **SFSafariExtensionHandler**
 
 Reference Link:
+* [link1](https://devstreaming-cdn.apple.com/videos/wwdc/2016/214b51jlndqja1bpptt/214/214_extending_your_app_with_safari_app_extensions.pdf?dl=1)
+* [Link2](https://speakerdeck.com/jsuder/building-safari-app-extensions?slide=7)
 
-[link1](https://devstreaming-cdn.apple.com/videos/wwdc/2016/214b51jlndqja1bpptt/214/214_extending_your_app_with_safari_app_extensions.pdf?dl=1)
+Bug:
 
-[Link2](https://speakerdeck.com/jsuder/building-safari-app-extensions?slide=7)
+If you would like for Apple to consider adding support for such features in the future, please submit an enhancement request via the Apple Bug Reporter tool at <https://developer.apple.com/bug-reporting/>.
