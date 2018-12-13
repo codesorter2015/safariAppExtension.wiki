@@ -5,5 +5,8 @@
 * Safari app extensions are bundled inside an app and distributed through the App Store.
 * Your Safari app extension can securely communicate with your app using shared resources.
 
+IPList:
+Use this to set keys for permissions, scripts, style sheets, contextual menu items, and toolbar items in the information property list file.
+
 To start safari app extension:
 https://developer.apple.com/documentation/safariservices#2191080
