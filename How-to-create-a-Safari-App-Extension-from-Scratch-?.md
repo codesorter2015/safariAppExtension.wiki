@@ -16,22 +16,15 @@ Build Process:
 
 When you build an extension based on an Xcode template, you get an extension bundle that ends in .appex. 
 
-
-
-* SFSafariContentScript - Info.plist (Key)
-* SFSafariStyleSheet    - Info.plist (Key)
-* SFSafariContextMenu   - Info.plist (Key)
-* SFSafariToolbarItem   - Info.plist (Key)
-
-
-
-
-
 All methods should be defined on **SFSafariExtensionHandler**
 
-Reference Link:
+Reference Links:
 * [link1](https://devstreaming-cdn.apple.com/videos/wwdc/2016/214b51jlndqja1bpptt/214/214_extending_your_app_with_safari_app_extensions.pdf?dl=1)
 * [Link2](https://speakerdeck.com/jsuder/building-safari-app-extensions?slide=7)
+
+Example Links
+* [link1](https://blog.yimingliu.com/2018/11/14/notes-on-porting-a-safari-extension-to-a-safari-app-extension/)
+* [link2](https://ulyngs.github.io/blog/posts/2018-11-02-how-to-build-safari-app-extensions/)
 
 Bug:
 
